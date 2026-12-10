@@ -97,8 +97,8 @@ audio_hewan = {
     "Kucing": cari_audio("*Cat_sound*.mp3"),
     "Anjing": cari_audio("*Anjing_Galak*.mp3"),
     "Kelinci": cari_audio("*Rabbit_Sounds*.mp3"),
-    "Burung": cari_audio("*Burung*.mp3"),
-    "Harimau": cari_audio("*Harimau*.mp3")
+    "Burung": cari_audio("*forest-birds*.mp3"),
+    "Harimau": cari_audio("*harimau_marah-www*.mp3")
 }
 
 
